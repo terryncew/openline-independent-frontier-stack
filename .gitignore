@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.openline_ifs/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+.pytest_cache/
+dist/
+build/
+
+# Never commit private keys or node state.
+node_identity.json
+*_node/

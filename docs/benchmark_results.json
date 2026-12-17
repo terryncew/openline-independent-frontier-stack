@@ -1,0 +1,473 @@
+{
+  "generated_at_utc": "2026-12-17T01:39:20Z",
+  "single_vs_stack": {
+    "benchmark": "single_model_vs_coordinated_ifs_stack_simulation",
+    "methodology_qualification": "SYNTHETIC_CALIBRATED_SIMULATION",
+    "live_components": [
+      "LocalDeterministicSolverAdapter",
+      "verifiers (equation, ols_regression, constraints, composition)",
+      "AuthorityBoundary (SQLite WAL + Ed25519)",
+      "BudgetGovernor (SQLite WAL)",
+      "TaskAllocator routing & escalation"
+    ],
+    "simulated_components": [
+      "CalibratedModelAdapter (sim-small-local, sim-medium-local, sim-frontier-single)"
+    ],
+    "not_measured_here": "Real open-weight or commercial frontier model weights were NOT executed in this offline benchmark. Results demonstrate routing, deterministic-tool offloading, and budget-allocation mechanics under explicitly disclosed synthetic accuracy/CU profiles.",
+    "task_count": 40,
+    "matched_budget_120cu": {
+      "single_small_local_sim": {
+        "arm": "single_small_local_120cu",
+        "budget_cap_cu": 120.0,
+        "total_cu_spent": 80.0,
+        "deterministic_tool_calls": 0,
+        "simulated_model_calls": 40,
+        "verifiable_pass_count": 17,
+        "verifiable_total": 30,
+        "verifiable_accuracy": 0.5667,
+        "verifiable_pass_per_100cu": 21.25,
+        "open_ended_mean_quality_all_tasks": 0.5335,
+        "open_ended_mean_quality_attempted": 0.5335,
+        "by_family": {
+          "quantitative_verification": {
+            "tasks": 10,
+            "attempted": 10,
+            "verified_pass": 7,
+            "deterministic_tool_calls": 0,
+            "simulated_model_calls": 10,
+            "mean_quality": 0.7,
+            "cu_spent": 20.0
+          },
+          "iterative_premise_revision": {
+            "tasks": 10,
+            "attempted": 10,
+            "verified_pass": 5,
+            "deterministic_tool_calls": 0,
+            "simulated_model_calls": 10,
+            "mean_quality": 0.5,
+            "cu_spent": 20.0
+          },
+          "modular_synthesis": {
+            "tasks": 10,
+            "attempted": 10,
+            "verified_pass": 5,
+            "deterministic_tool_calls": 0,
+            "simulated_model_calls": 10,
+            "mean_quality": 0.5,
+            "cu_spent": 20.0
+          },
+          "open_ended_ambiguous": {
+            "tasks": 10,
+            "attempted": 10,
+            "verified_pass": 0,
+            "deterministic_tool_calls": 0,
+            "simulated_model_calls": 10,
+            "mean_quality": 0.5335,
+            "cu_spent": 20.0
+          }
+        }
+      },
+      "single_frontier_model_sim": {
+        "arm": "single_frontier_120cu",
+        "budget_cap_cu": 120.0,
+        "total_cu_spent": 120.0,
+        "deterministic_tool_calls": 0,
+        "simulated_model_calls": 6,
+        "verifiable_pass_count": 5,
+        "verifiable_total": 30,
+        "verifiable_accuracy": 0.1667,
+        "verifiable_pass_per_100cu": 4.17,
+        "open_ended_mean_quality_all_tasks": 0.0,
+        "open_ended_mean_quality_attempted": 0.0,
+        "by_family": {
+          "quantitative_verification": {
+            "tasks": 10,
+            "attempted": 6,
+            "verified_pass": 5,
+            "deterministic_tool_calls": 0,
+            "simulated_model_calls": 6,
+            "mean_quality": 0.5,
+            "cu_spent": 120.0
+          },
+          "iterative_premise_revision": {
+            "tasks": 10,
+            "attempted": 0,
+            "verified_pass": 0,
+            "deterministic_tool_calls": 0,
+            "simulated_model_calls": 0,
+            "mean_quality": 0.0,
+            "cu_spent": 0.0
+          },
+          "modular_synthesis": {
+            "tasks": 10,
+            "attempted": 0,
+            "verified_pass": 0,
+            "deterministic_tool_calls": 0,
+            "simulated_model_calls": 0,
+            "mean_quality": 0.0,
+            "cu_spent": 0.0
+          },
+          "open_ended_ambiguous": {
+            "tasks": 10,
+            "attempted": 0,
+            "verified_pass": 0,
+            "deterministic_tool_calls": 0,
+            "simulated_model_calls": 0,
+            "mean_quality": 0.0,
+            "cu_spent": 0.0
+          }
+        }
+      },
+      "openline_ifs_stack": {
+        "arm": "openline_ifs_stack_120cu",
+        "budget_cap_cu": 120.0,
+        "total_cu_spent": 75.0,
+        "deterministic_tool_calls": 30,
+        "simulated_model_calls": 10,
+        "verifiable_pass_count": 30,
+        "verifiable_total": 30,
+        "verifiable_accuracy": 1.0,
+        "verifiable_pass_per_100cu": 40.0,
+        "open_ended_mean_quality_all_tasks": 0.7227,
+        "open_ended_mean_quality_attempted": 0.7227,
+        "by_family": {
+          "quantitative_verification": {
+            "tasks": 10,
+            "attempted": 10,
+            "verified_pass": 10,
+            "deterministic_tool_calls": 10,
+            "simulated_model_calls": 0,
+            "mean_quality": 1.0,
+            "cu_spent": 5.0
+          },
+          "iterative_premise_revision": {
+            "tasks": 10,
+            "attempted": 10,
+            "verified_pass": 10,
+            "deterministic_tool_calls": 10,
+            "simulated_model_calls": 0,
+            "mean_quality": 1.0,
+            "cu_spent": 5.0
+          },
+          "modular_synthesis": {
+            "tasks": 10,
+            "attempted": 10,
+            "verified_pass": 10,
+            "deterministic_tool_calls": 10,
+            "simulated_model_calls": 0,
+            "mean_quality": 1.0,
+            "cu_spent": 5.0
+          },
+          "open_ended_ambiguous": {
+            "tasks": 10,
+            "attempted": 10,
+            "verified_pass": 0,
+            "deterministic_tool_calls": 0,
+            "simulated_model_calls": 10,
+            "mean_quality": 0.7227,
+            "cu_spent": 60.0
+          }
+        }
+      }
+    },
+    "full_coverage_800cu": {
+      "single_small_local_sim": {
+        "arm": "single_small_local_800cu",
+        "budget_cap_cu": 800.0,
+        "total_cu_spent": 80.0,
+        "deterministic_tool_calls": 0,
+        "simulated_model_calls": 40,
+        "verifiable_pass_count": 17,
+        "verifiable_total": 30,
+        "verifiable_accuracy": 0.5667,
+        "verifiable_pass_per_100cu": 21.25,
+        "open_ended_mean_quality_all_tasks": 0.5335,
+        "open_ended_mean_quality_attempted": 0.5335,
+        "by_family": {
+          "quantitative_verification": {
+            "tasks": 10,
+            "attempted": 10,
+            "verified_pass": 7,
+            "deterministic_tool_calls": 0,
+            "simulated_model_calls": 10,
+            "mean_quality": 0.7,
+            "cu_spent": 20.0
+          },
+          "iterative_premise_revision": {
+            "tasks": 10,
+            "attempted": 10,
+            "verified_pass": 5,
+            "deterministic_tool_calls": 0,
+            "simulated_model_calls": 10,
+            "mean_quality": 0.5,
+            "cu_spent": 20.0
+          },
+          "modular_synthesis": {
+            "tasks": 10,
+            "attempted": 10,
+            "verified_pass": 5,
+            "deterministic_tool_calls": 0,
+            "simulated_model_calls": 10,
+            "mean_quality": 0.5,
+            "cu_spent": 20.0
+          },
+          "open_ended_ambiguous": {
+            "tasks": 10,
+            "attempted": 10,
+            "verified_pass": 0,
+            "deterministic_tool_calls": 0,
+            "simulated_model_calls": 10,
+            "mean_quality": 0.5335,
+            "cu_spent": 20.0
+          }
+        }
+      },
+      "single_frontier_model_sim": {
+        "arm": "single_frontier_800cu",
+        "budget_cap_cu": 800.0,
+        "total_cu_spent": 800.0,
+        "deterministic_tool_calls": 0,
+        "simulated_model_calls": 40,
+        "verifiable_pass_count": 28,
+        "verifiable_total": 30,
+        "verifiable_accuracy": 0.9333,
+        "verifiable_pass_per_100cu": 3.5,
+        "open_ended_mean_quality_all_tasks": 0.9101,
+        "open_ended_mean_quality_attempted": 0.9101,
+        "by_family": {
+          "quantitative_verification": {
+            "tasks": 10,
+            "attempted": 10,
+            "verified_pass": 9,
+            "deterministic_tool_calls": 0,
+            "simulated_model_calls": 10,
+            "mean_quality": 0.9,
+            "cu_spent": 200.0
+          },
+          "iterative_premise_revision": {
+            "tasks": 10,
+            "attempted": 10,
+            "verified_pass": 10,
+            "deterministic_tool_calls": 0,
+            "simulated_model_calls": 10,
+            "mean_quality": 1.0,
+            "cu_spent": 200.0
+          },
+          "modular_synthesis": {
+            "tasks": 10,
+            "attempted": 10,
+            "verified_pass": 9,
+            "deterministic_tool_calls": 0,
+            "simulated_model_calls": 10,
+            "mean_quality": 0.9,
+            "cu_spent": 200.0
+          },
+          "open_ended_ambiguous": {
+            "tasks": 10,
+            "attempted": 10,
+            "verified_pass": 0,
+            "deterministic_tool_calls": 0,
+            "simulated_model_calls": 10,
+            "mean_quality": 0.9101,
+            "cu_spent": 200.0
+          }
+        }
+      },
+      "openline_ifs_stack": {
+        "arm": "openline_ifs_stack_800cu",
+        "budget_cap_cu": 800.0,
+        "total_cu_spent": 75.0,
+        "deterministic_tool_calls": 30,
+        "simulated_model_calls": 10,
+        "verifiable_pass_count": 30,
+        "verifiable_total": 30,
+        "verifiable_accuracy": 1.0,
+        "verifiable_pass_per_100cu": 40.0,
+        "open_ended_mean_quality_all_tasks": 0.7227,
+        "open_ended_mean_quality_attempted": 0.7227,
+        "by_family": {
+          "quantitative_verification": {
+            "tasks": 10,
+            "attempted": 10,
+            "verified_pass": 10,
+            "deterministic_tool_calls": 10,
+            "simulated_model_calls": 0,
+            "mean_quality": 1.0,
+            "cu_spent": 5.0
+          },
+          "iterative_premise_revision": {
+            "tasks": 10,
+            "attempted": 10,
+            "verified_pass": 10,
+            "deterministic_tool_calls": 10,
+            "simulated_model_calls": 0,
+            "mean_quality": 1.0,
+            "cu_spent": 5.0
+          },
+          "modular_synthesis": {
+            "tasks": 10,
+            "attempted": 10,
+            "verified_pass": 10,
+            "deterministic_tool_calls": 10,
+            "simulated_model_calls": 0,
+            "mean_quality": 1.0,
+            "cu_spent": 5.0
+          },
+          "open_ended_ambiguous": {
+            "tasks": 10,
+            "attempted": 10,
+            "verified_pass": 0,
+            "deterministic_tool_calls": 0,
+            "simulated_model_calls": 10,
+            "mean_quality": 0.7227,
+            "cu_spent": 60.0
+          }
+        }
+      }
+    },
+    "boundary_finding": "In this synthetic calibrated simulation, on deterministically verifiable tasks (30/40), routing to the live local deterministic solver achieves 100.0% (30/30) verified pass rate using 30 local deterministic tool calls (15.0 CU on verifiable tasks) vs. 28/30 at 600.0 synthetic CU for the simulated single frontier profile. On open-ended non-verifiable tasks (10/40, where no deterministic verifier applies), the simulated single frontier profile achieves higher per-task rubric score (0.910 vs. 0.723) when budget is unconstrained (800 CU). These figures illustrate the architectural boundary under synthetic model profiles and do NOT claim measured frontier equivalence."
+  },
+  "research_mesh": {
+    "benchmark": "decentralized_research_mesh_local_process_scaling_and_adversarial_resilience",
+    "methodology_qualification": "LOCAL_PROCESS_DETERMINISTIC_AND_CRYPTO_MEASUREMENT",
+    "scope_note": "Measures live Ed25519 verification, SQLite WAL persistence, receiver-approved spec validation, and bundle exchange across local node directories in a single process. Does not measure wide-area network latency or live LLM inference.",
+    "scaling_trials": [
+      {
+        "num_nodes": 1,
+        "objective_subtasks": 20,
+        "mesh_total_solver_calls": 20,
+        "uncoordinated_solver_calls": 20,
+        "duplicated_effort_saved_pct": 0.0,
+        "verified_artifacts_per_node_min": 20,
+        "verified_artifacts_per_node_max": 20,
+        "effective_knowledge_compounding_multiplier": 1.0,
+        "inherited_artifacts_total": 0,
+        "verification_time_ms_total": 94.08,
+        "verification_time_ms_per_node": 94.08,
+        "sync_wall_ms": 0.02,
+        "total_wall_ms": 108.44,
+        "sync_kbytes_per_node": 22.31
+      },
+      {
+        "num_nodes": 2,
+        "objective_subtasks": 20,
+        "mesh_total_solver_calls": 20,
+        "uncoordinated_solver_calls": 40,
+        "duplicated_effort_saved_pct": 50.0,
+        "verified_artifacts_per_node_min": 20,
+        "verified_artifacts_per_node_max": 20,
+        "effective_knowledge_compounding_multiplier": 2.0,
+        "inherited_artifacts_total": 20,
+        "verification_time_ms_total": 175.82,
+        "verification_time_ms_per_node": 87.91,
+        "sync_wall_ms": 128.17,
+        "total_wall_ms": 187.9,
+        "sync_kbytes_per_node": 22.29
+      },
+      {
+        "num_nodes": 4,
+        "objective_subtasks": 20,
+        "mesh_total_solver_calls": 20,
+        "uncoordinated_solver_calls": 80,
+        "duplicated_effort_saved_pct": 75.0,
+        "verified_artifacts_per_node_min": 20,
+        "verified_artifacts_per_node_max": 20,
+        "effective_knowledge_compounding_multiplier": 4.0,
+        "inherited_artifacts_total": 60,
+        "verification_time_ms_total": 376.5,
+        "verification_time_ms_per_node": 94.12,
+        "sync_wall_ms": 342.85,
+        "total_wall_ms": 390.02,
+        "sync_kbytes_per_node": 22.29
+      },
+      {
+        "num_nodes": 8,
+        "objective_subtasks": 20,
+        "mesh_total_solver_calls": 20,
+        "uncoordinated_solver_calls": 160,
+        "duplicated_effort_saved_pct": 87.5,
+        "verified_artifacts_per_node_min": 20,
+        "verified_artifacts_per_node_max": 20,
+        "effective_knowledge_compounding_multiplier": 8.0,
+        "inherited_artifacts_total": 140,
+        "verification_time_ms_total": 784.18,
+        "verification_time_ms_per_node": 98.02,
+        "sync_wall_ms": 761.55,
+        "total_wall_ms": 796.82,
+        "sync_kbytes_per_node": 22.29
+      },
+      {
+        "num_nodes": 16,
+        "objective_subtasks": 20,
+        "mesh_total_solver_calls": 20,
+        "uncoordinated_solver_calls": 320,
+        "duplicated_effort_saved_pct": 93.75,
+        "verified_artifacts_per_node_min": 20,
+        "verified_artifacts_per_node_max": 20,
+        "effective_knowledge_compounding_multiplier": 16.0,
+        "inherited_artifacts_total": 300,
+        "verification_time_ms_total": 1575.48,
+        "verification_time_ms_per_node": 98.47,
+        "sync_wall_ms": 1553.32,
+        "total_wall_ms": 1591.13,
+        "sync_kbytes_per_node": 22.31
+      }
+    ],
+    "adversarial_trials": [
+      {
+        "adversary_fraction": 0.0,
+        "honest_nodes": 10,
+        "adversarial_nodes": 0,
+        "attack_envelopes_sent": 0,
+        "rejected_forged_or_tampered": 0,
+        "quarantined_signed_false_claims": 0,
+        "false_acceptance_count": 0,
+        "false_acceptance_rate": 0.0,
+        "honest_artifacts_retained": 10,
+        "honest_artifacts_total": 10,
+        "defense_wall_ms": 0.0
+      },
+      {
+        "adversary_fraction": 0.1,
+        "honest_nodes": 9,
+        "adversarial_nodes": 1,
+        "attack_envelopes_sent": 2,
+        "rejected_forged_or_tampered": 1,
+        "quarantined_signed_false_claims": 1,
+        "false_acceptance_count": 0,
+        "false_acceptance_rate": 0.0,
+        "honest_artifacts_retained": 10,
+        "honest_artifacts_total": 10,
+        "defense_wall_ms": 4.37
+      },
+      {
+        "adversary_fraction": 0.25,
+        "honest_nodes": 8,
+        "adversarial_nodes": 2,
+        "attack_envelopes_sent": 6,
+        "rejected_forged_or_tampered": 2,
+        "quarantined_signed_false_claims": 2,
+        "false_acceptance_count": 0,
+        "false_acceptance_rate": 0.0,
+        "honest_artifacts_retained": 10,
+        "honest_artifacts_total": 10,
+        "defense_wall_ms": 20.95
+      },
+      {
+        "adversary_fraction": 0.4,
+        "honest_nodes": 6,
+        "adversarial_nodes": 4,
+        "attack_envelopes_sent": 20,
+        "rejected_forged_or_tampered": 4,
+        "quarantined_signed_false_claims": 4,
+        "false_acceptance_count": 0,
+        "false_acceptance_rate": 0.0,
+        "honest_artifacts_retained": 10,
+        "honest_artifacts_total": 10,
+        "defense_wall_ms": 80.53
+      }
+    ],
+    "summary_finding": "Across local-process sovereign nodes scaling from N=1 to N=16 with receiver-approved objective specs, deterministic artifact inheritance saves up to 93.75% of duplicated local solver work (16.0x verified artifact availability per solver call), while Ed25519 + receiver-bound deterministic verification keeps false acceptance at 0.0% even at 40% adversarial participation with sybil endorsements."
+  },
+  "total_benchmark_wall_s": 4.072
+}
