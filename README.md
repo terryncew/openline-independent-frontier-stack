@@ -4,7 +4,7 @@
 
 **Developer preview v0.1.0.** Free MIT-licensed reference implementation. Start with the offline demo and signed artifact exchange; this is not a hosted service or production security boundary.
 
-A local-first, provider-independent AI research stack and **Decentralized Human-Intelligence Research Mesh** that enables ordinary people on consumer hardware to conduct sustained, independently verifiable intellectual work without depending on any single AI provider or central institution.
+A local-first research stack for preserving and independently checking intellectual work. In the released offline demo, two separately initialized research nodes exchange signed artifacts, verify them against receiver-approved specifications, and retain durable project state. The stack is designed for interchangeable AI providers and decentralized collaboration; live cross-provider and wide-area human deployment are not established.
 
 ## Core Design Principles
 
